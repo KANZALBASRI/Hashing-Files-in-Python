@@ -106,16 +106,20 @@ This project uses a dedicated local test directory to demonstrate file integrity
 - Add logging functionality.## 12. Screenshots
 
 ### Normal Execution
-![Normal Execution](screenshots/normal_execution.png)
+![Normal Execution](screenshots/Normal_execution.png)
 
 ### Modified directory
-![Modified Directory](screenshots/missing_directory.png)
+![Modified Directory](screenshots/Test_a_missing_directory.png)
 
 ### Error Handling
-![Missing File](screenshots/missing_file.png)
+![Missing File](screenshots/Test_a_missing_file.png)
 
 ### Hash Verification
-![Hash Verification](screenshots/changing_hashing.png)
+![Hash Verification](screenshots/Hash_verification.png)
+
+### Hash Calculate the hash using Linux
+![Hash Calculating](screenshots/Calculate_the_hash_using_Linux.png)
+
 
 ## 11. Author
 
