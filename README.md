@@ -109,7 +109,7 @@ This project uses a dedicated local test directory to demonstrate file integrity
 ![Normal Execution](screenshots/normal_execution.png)
 
 ### Modified directory
-![Modified Directory](screenshots/missing directory.png)
+![Modified Directory](screenshots/missing_directory.png)
 
 ### Error Handling
 ![Missing File](screenshots/missing_file.png)
